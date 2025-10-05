@@ -1,0 +1,146 @@
+/* Estilo general */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f6fa;
+  padding: 50px; /* Espacio interior en todo el borde */
+}
+
+:root {
+  --color-principal: #273c75;
+  --color-secundario: #718093;
+}
+
+
+/* Encabezado */
+header {
+  background-color: #222;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+}
+
+a {
+  color: var(--color-principal);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  color: var(--color-secundario);
+}
+
+
+.logo {
+  width: 100px;
+}
+
+/* Navegación */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav {
+  background-color: rgba(0, 0, 0, 0.8); /* negro con 80% opacidad */
+  padding: 10px 20px;
+  position: sticky; /* queda fijo al hacer scroll */
+  top: 0;
+  z-index: 1000; /* para que quede sobre todo */
+}
+
+.navbar-item a {
+  color: white; /* color normal */
+  text-decoration: none;
+  padding: 5px 10px;
+  transition: color 0.3s;
+}
+
+.navbar-item a:hover {
+  color: #ff9900; /* color al pasar el mouse */
+}
+
+
+nav a:hover {
+  color: #ff6347;
+}
+
+/* Productos */
+.productos {
+  text-align: center;
+  padding: 40px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.item img {
+  width: 60%;
+  border: 2px solid #ccc;
+  border-radius: 100px;
+  transition: transform 0.3s;
+}
+
+.item img:hover {
+  transform: scale(1.05);
+} 
+
+
+.item {
+  background-color: white;
+  padding: 20px;
+  border-radius: 300px; /* Esquinas redondeadas */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1); /* Sombras suaves */
+  transition: transform 0.2s, box-shadow 0.2s; /* Animación sutil */
+}
+
+.item:hover {
+  transform: translateY(-5px); /* Se eleva un poco al pasar el mouse */
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+button {
+  background-color: #ff6347;
+  border: none;
+  color: white;
+  padding: 10px;
+  border-radius: 5px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #e5533d;
+}
+
+/* Testimonios */
+.testimonios {
+  background-color: #fff;
+  margin: 40px;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+blockquote {
+  font-style: italic;
+  color: #555;
+}
+
+/* Footer */
+footer {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+
+.contenedor {
+  text-align: center; /* Esto centra las imágenes dentro del div */
+}
+
